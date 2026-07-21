@@ -12,3 +12,4 @@ c:\Users\Benhu\Desktop\coding\MyConsoleApp\obj\Debug\net10.0\refint\MyConsoleApp
 c:\Users\Benhu\Desktop\coding\MyConsoleApp\obj\Debug\net10.0\MyConsoleApp.pdb
 c:\Users\Benhu\Desktop\coding\MyConsoleApp\obj\Debug\net10.0\MyConsoleApp.genruntimeconfig.cache
 c:\Users\Benhu\Desktop\coding\MyConsoleApp\obj\Debug\net10.0\ref\MyConsoleApp.dll
+c:\Users\Benhu\Desktop\coding\MyConsoleApp\obj\Debug\net10.0\MyConsoleApp.sourcelink.json
